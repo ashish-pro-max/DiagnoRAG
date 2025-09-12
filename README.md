@@ -8,6 +8,14 @@ A **Gen-powered medical report diagnosis** application (Retrieval-Augmented Gene
 ## Demo / Live
 * https://diagnorag.streamlit.app/
 
+If you wanna skip Signup → Login credentials for demo purpose:
+
+ For patient ->
+  Username: testpatient    |    Password: test123
+ 
+ For doctor ->
+  Username: testdoc    |    Password: test@
+
 ---
 
 ## Tech stack
@@ -214,4 +222,5 @@ Contributions welcome! Suggested workflow:
 4. Open a PR and explain the change.
 
 ---
+
 
