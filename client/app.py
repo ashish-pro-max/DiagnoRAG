@@ -147,7 +147,7 @@ else:
 st.title("👨‍⚕️ DiagnoRAG : GenAI-Powered Medical Diagnosis")
 st.markdown("This application uses a FastAPI backend with a LangChain/GenAI stack to help patients get a diagnosis from their reports and allow doctors to access their patients' diagnosis history.")
 st.markdown("""
-**Login credentials for demo purpose:**
+**If you wanna skip Signup -> Login credentials for demo purpose:**
 
 * **For patient:**
     * **Username:** `testpatient`
