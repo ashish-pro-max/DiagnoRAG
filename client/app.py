@@ -146,7 +146,17 @@ else:
 
 st.title("👨‍⚕️ DiagnoRAG : GenAI-Powered Medical Diagnosis")
 st.markdown("This application uses a FastAPI backend with a LangChain/GenAI stack to help patients get a diagnosis from their reports and allow doctors to access their patients' diagnosis history.")
-st.markdown("Testuser credentials for demo purpose :- For patient : Username = testpatient Password = test123  |  For doctor : Username = testdoc Password = test@.")
+st.markdown("""
+**Test credentials for demo purpose:**
+
+* **For patient:**
+    * **Username:** `testpatient`
+    * **Password:** `test123`
+<br>
+* **For doctor:**
+    * **Username:** `testdoc`
+    * **Password:** `test@.`
+""")
 
 if not st.session_state.logged_in:
     st.info("Please log in or sign up to use the application.")
