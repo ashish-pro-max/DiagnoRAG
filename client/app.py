@@ -95,7 +95,7 @@ def get_doctor_diagnosis(auth, patient_name):
         return 503, {"detail": "Server is unavailable. Please try again later."}
     
 # Sidebar and Authentication Flow 
-st.sidebar.title("Testuser credentials for demo purpose :- For patient : Username = testpatient Password = test123  |  For doctor : Username = testdoc Password = test@")
+st.sidebar.title("Navigator")
 st.sidebar.markdown("---")
 
 if st.session_state.logged_in:
@@ -146,6 +146,7 @@ else:
 
 st.title("👨‍⚕️ DiagnoRAG : GenAI-Powered Medical Diagnosis")
 st.markdown("This application uses a FastAPI backend with a LangChain/GenAI stack to help patients get a diagnosis from their reports and allow doctors to access their patients' diagnosis history.")
+st.markdown("Testuser credentials for demo purpose :- For patient : Username = testpatient Password = test123  |  For doctor : Username = testdoc Password = test@.")
 
 if not st.session_state.logged_in:
     st.info("Please log in or sign up to use the application.")
