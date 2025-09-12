@@ -95,7 +95,9 @@ def get_doctor_diagnosis(auth, patient_name):
         return 503, {"detail": "Server is unavailable. Please try again later."}
     
 # Sidebar and Authentication Flow 
-st.sidebar.title("Testuser")
+st.sidebar.title("Testuser credentials for demo purpose : 
+For patient : Username = testpatient Password = test123
+For doctor : Username = testdoc Password = test@")
 st.sidebar.markdown("---")
 
 if st.session_state.logged_in:
