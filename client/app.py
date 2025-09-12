@@ -152,10 +152,10 @@ st.markdown("""
 * **For patient:**
     * **Username:** `testpatient`
     * **Password:** `test123`
-<br>
+
 * **For doctor:**
     * **Username:** `testdoc`
-    * **Password:** `test@.`
+    * **Password:** `test@`
 """)
 
 if not st.session_state.logged_in:
